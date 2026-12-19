@@ -1,19 +1,45 @@
-<img src="assets/banner.svg" alt="Sai Dheeraj Gantala, platform engineer building AI agent infrastructure" width="100%">
+<p align="center">
+  <img width="100%" src="assets/banner.svg" alt="Sai Dheeraj Gantala, platform engineer building AI agent infrastructure">
+</p>
 
-Platform engineer building the infrastructure AI agents run on: cloud platforms, MCP integrations and the workflows that tie them together. 4+ years across Xebia and EPAM Systems.
+<p align="center">
+  <img src="assets/typing.svg" alt="Platform engineer at EPAM Systems. I build the infrastructure AI agents run on. MCP, LangGraph, Temporal, Kubernetes. Open to full-time roles and freelance projects.">
+</p>
 
-🌐 **[saidheerajgantala.me](https://saidheerajgantala.me)** · 💼 [LinkedIn](https://www.linkedin.com/in/saidheerajgantala) · ✉️ [gantala.saidheeraj@gmail.com](mailto:gantala.saidheeraj@gmail.com) · 📍 Bengaluru, India
+<p align="center">
+  <a href="https://saidheerajgantala.me"><img src="assets/badge-website.svg" alt="saidheerajgantala.me"></a>
+  <a href="https://www.linkedin.com/in/saidheerajgantala"><img src="assets/badge-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:gantala.saidheeraj@gmail.com"><img src="assets/badge-email.svg" alt="Email"></a>
+  <img src="assets/badge-location.svg" alt="Bengaluru, India">
+</p>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 🛠️ What I'm working on
+### 👋 About
 
-- 🏢 **At EPAM:** an enterprise platform for AI agents, MCP tool integrations and agentic workflows, with long-running automation on Temporal and developer portals on Backstage. I also built tenant-specific Kubernetes CronJob scheduling used by 20+ teams.
-- 🔬 **On the side:** agents that survive a restart, using Temporal to make long agent runs resumable.
+Platform engineer with 4+ years across Xebia and EPAM Systems. I build the infrastructure AI agents run on: cloud platforms, MCP integrations and the workflows that tie them together.
+
+At EPAM I'm building an enterprise platform for AI agents, MCP tool integrations and agentic workflows, with long-running automation on Temporal and developer portals on Backstage. I also built tenant-specific Kubernetes CronJob scheduling used by 20+ teams. On the side I'm working on agents that survive a restart, using Temporal to make long agent runs resumable.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 🚀 Projects
+### 🧰 Stack
+
+<p align="center">
+  <img width="100%" src="assets/stack.svg" alt="AI: MCP, LangGraph, Google ADK, LangChain, CrewAI, OpenAI, Ollama, RAG, vector databases, Claude Code, Codex. Languages: Python, Go, Java, TypeScript, Ruby. Backend: FastAPI, Ruby on Rails, Spring Boot, GraphQL, Hasura, SQLAlchemy, React, Next.js. Cloud: AWS, Azure, GCP, Terraform, AWS CDK, Kubernetes, Docker, CloudFormation. Platform: Temporal, Backstage, Vault, GitHub Actions, Jenkins, Jira. Data: PostgreSQL, MongoDB, Aurora, DynamoDB, ELK, Elastic APM, CloudWatch, Prometheus, Grafana.">
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+### 💼 Career
+
+<p align="center">
+  <img width="100%" src="assets/timeline.svg" alt="Engineer Intern at Xebia from March 2022, Associate Software Engineer from July 2022, Software Engineer from July 2023, Platform Engineer at EPAM Systems from October 2025.">
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+### 🚀 Projects
 
 | Project | What it is |
 | --- | --- |
@@ -25,17 +51,12 @@ Platform engineer building the infrastructure AI agents run on: cloud platforms,
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 🧰 What I use
+### 🏅 Certifications
 
-- 🤖 **AI:** MCP, LangGraph, Google ADK, LangChain, CrewAI, OpenAI, Ollama, RAG, vector databases
-- 💬 **Languages:** Python, Go, Java, TypeScript, Ruby
-- ⚙️ **Backend:** FastAPI, Ruby on Rails, Spring Boot, GraphQL, Hasura
-- ☁️ **Cloud and infrastructure:** AWS, Azure, GCP, Terraform, AWS CDK, Kubernetes, Docker
-- 🧩 **Platform:** Temporal, Backstage, Vault, GitHub Actions
-- 📊 **Data and observability:** PostgreSQL, MongoDB, Aurora, ELK, Elastic APM, CloudWatch, Prometheus, Grafana
+<p align="center">
+  <img width="100%" src="assets/certs.svg" alt="AWS Certified DevOps Engineer Professional (Mar 2025), AWS Certified Machine Learning Engineer (May 2025), Google Professional Cloud Architect (Jun 2024), Google Gemini Enterprise Agent Development and Deployment (Aug 2026), Cisco Ethical Hacker (Feb 2025).">
+</p>
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## 🏅 Certifications
-
-AWS Certified DevOps Engineer (Professional) · AWS Certified Machine Learning Engineer · Google Professional Cloud Architect · Google Gemini Enterprise: Agent Development and Deployment · Cisco Ethical Hacker
+<p align="center">
+  <img width="100%" src="assets/footer.svg" alt="Open to full-time roles and freelance projects. saidheerajgantala.me">
+</p>

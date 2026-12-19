@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="1000" height="130" role="img" aria-label="Open to full-time roles and freelance projects">
+<style>
+.l{fill:none;stroke-width:6;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2s ease-out forwards}
+.d{animation:run 6s ease-in-out infinite alternate}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(900px)}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; transform: none !important; } }
+</style>
+<rect width="1000" height="130" rx="14" fill="#2b2d2f"/>
+<text x="500" y="58" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#f3f2ee">Open to full-time roles and freelance projects.</text>
+<text x="500" y="86" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#c9c7c2">saidheerajgantala.me</text>
+<path class="l" pathLength="1" stroke="#0067b1" d="M50 112 H350"/>
+<path class="l" pathLength="1" stroke="#f28c1e" style="animation-delay:.4s" d="M350 112 H650"/>
+<path class="l" pathLength="1" stroke="#f45ba7" style="animation-delay:.8s" d="M650 112 H950"/>
+<circle class="d" cx="50" cy="112" r="7" fill="#f3f2ee"/>
+</svg>

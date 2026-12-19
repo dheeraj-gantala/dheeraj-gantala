@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 40" width="134" height="40" role="img" aria-label="LinkedIn">
+  <rect x="1.5" y="1.5" width="131" height="37" rx="18.5" fill="#2b2d2f" stroke="#f28c1e" stroke-width="3"/>
+  <circle cx="22" cy="20.0" r="5" fill="#f28c1e"/>
+  <text x="36" y="25.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#f3f2ee">LinkedIn</text>
+</svg>
