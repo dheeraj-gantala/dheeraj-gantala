@@ -56,10 +56,10 @@ At EPAM I'm building an enterprise platform for AI agents, MCP tool integrations
 <p align="center">
   <a href="https://www.credly.com/badges/beaba153-e27f-4e66-ae75-adb1d8b9810b/public_url"><img width="49%" src="assets/cert-aws-devops.svg" alt="AWS Certified DevOps Engineer, Professional (Mar 2025)"></a>
   <a href="https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"><img width="49%" src="assets/cert-aws-ml.svg" alt="AWS Certified Machine Learning Engineer (May 2025)"></a>
-  <a href="https://www.credly.com/badges/1ffec24f-c758-4b83-abac-ca1218ff6b11"><img width="49%" src="assets/cert-gcp-architect.svg" alt="Google Professional Cloud Architect (Jun 2024)"></a>
+  <a href="https://www.credly.com/badges/c733f499-f7c8-4345-827b-aaae5e908fa0"><img width="49%" src="assets/cert-gcp-architect.svg" alt="Google Professional Cloud Architect (Jun 2024)"></a>
   <a href="https://cloud.google.com/learn/certification"><img width="49%" src="assets/cert-gemini-agents.svg" alt="Gemini Enterprise: Agent Development (Aug 2026)"></a>
-  <a href="https://cloud.google.com/learn/certification"><img width="49%" src="assets/cert-gemini-deploy.svg" alt="Gemini Enterprise: Deployment (Aug 2026)"></a>
-  <a href="https://www.netacad.com/courses/ethical-hacker"><img width="49%" src="assets/cert-cisco.svg" alt="Cisco Ethical Hacker (Feb 2025)"></a>
+  <a href="https://www.credly.com/badges/04a0563b-0367-46d6-8129-5aa2d01d1d9a/public_url"><img width="49%" src="assets/cert-gemini-deploy.svg" alt="Gemini Enterprise: Deployment (Aug 2026)"></a>
+  <a href="https://www.credly.com/badges/2fc87921-43bd-4807-bab1-03094318456c"><img width="49%" src="assets/cert-cisco.svg" alt="Cisco Ethical Hacker (Feb 2025)"></a>
 </p>
 
 <p align="center">
