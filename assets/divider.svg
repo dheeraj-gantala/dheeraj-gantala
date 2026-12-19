@@ -1,10 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 12" width="1000" height="12" role="presentation" aria-hidden="true">
   <style>
     .l { stroke-width: 3; fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 3s ease-out forwards; }
-    .a { stroke: #0068b7; } .b { stroke: #f5891f; animation-delay: .4s; } .c { stroke: #ee5da8; animation-delay: .8s; }
-    .d { fill: #ee5da8; animation: move 5s ease-in-out infinite alternate; }
+    .a { stroke: #0068b7; } .b { stroke: #f5891f; animation-delay: .4s; } .c { stroke: #f45ba7; animation-delay: .8s; }
+        .d { fill: #0068b7; animation: run 6s linear infinite alternate; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
-    @keyframes move { from { transform: translateX(0); } to { transform: translateX(990px); } }
+    @keyframes run {
+      0%    { transform: translateX(0);       fill: #0068b7; }
+      33%   { transform: translateX(326.7px); fill: #0068b7; }
+      33.3% { transform: translateX(329.7px); fill: #f5891f; }
+      66.6% { transform: translateX(659.3px); fill: #f5891f; }
+      66.9% { transform: translateX(662.3px); fill: #f45ba7; }
+      100%  { transform: translateX(990px);   fill: #f45ba7; }
+    }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; stroke-dashoffset: 0; } }
   </style>
   <path class="l a" pathLength="1" d="M0 6 H330"/>
