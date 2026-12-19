@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 66" width="485" height="66" role="img" aria-label="Ethical Hacker, Cisco · Feb 2025">
+<style>.c{opacity:0;animation:in .5s ease-out 0.60s forwards}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; transform: none !important; } }</style>
+<g class="c"><rect width="485" height="66" rx="12" fill="#2b2d2f"/><rect width="8" height="66" rx="4" fill="#f45ba7"/>
+<text x="26" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#f3f2ee">Ethical Hacker</text>
+<text x="26" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9c7c2">Cisco · Feb 2025</text>
+<text x="458" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#f45ba7">↗</text></g>
+</svg>
